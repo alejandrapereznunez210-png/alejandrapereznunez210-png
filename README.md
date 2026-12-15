@@ -21,15 +21,15 @@ I enjoy the process of imagining an application, designing its interface and bui
 
 My main interests include:
 
-- 🎨 **UI/UX Design:** creating intuitive, accessible and visually appealing interfaces.
-- 💻 **Frontend Development:** building responsive and interactive web experiences.
-- ⚙️ **Backend Development:** designing application logic, APIs and functional systems.
-- 🗄️ **Database Design:** organizing information, users and business processes.
-- 💡 **Product Development:** turning real-world needs into useful digital solutions.
+-  **UI/UX Design:** creating intuitive, accessible and visually appealing interfaces.
+-  **Frontend Development:** building responsive and interactive web experiences.
+-  **Backend Development:** designing application logic, APIs and functional systems.
+-  **Database Design:** organizing information, users and business processes.
+-  **Product Development:** turning real-world needs into useful digital solutions.
 
 I'm continuously learning, experimenting and improving through practical projects.
 
-## 🛠️ Technologies & Tools
+##  Technologies & Tools
 
 ### Languages
 <p>
@@ -46,34 +46,34 @@ I'm continuously learning, experimenting and improving through practical project
   <img src="https://skillicons.dev/icons?i=firebase,postgres,git,github,vscode,figma" />
 </p>
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### ☕ ÉTER Café
+###  ÉTER Café
 **A digital ordering experience for a real café business.**
 
 A web application designed to simplify the customer ordering process through an intuitive interface and a carefully designed user experience.
 
 **Focus areas:** UI/UX Design · Frontend Development · Order Management
 
-### 🌱 AGROVÍA
+###  AGROVÍA
 **Technology applied to agricultural challenges.**
 
 An application concept that explores how satellite data and digital tools can help small-scale farmers make more informed decisions.
 
 **Focus areas:** Mobile Development · Data Integration · Digital Solutions
 
-### 💻 More projects coming soon
+###  More projects coming soon
 
 I'm continuously developing new projects to explore software architecture, APIs, databases, automation and user-centered applications.
 
-## 🎯 Currently Exploring
+##  Currently Exploring
 
 - Improving my UI/UX and frontend development skills.
 - Building complete applications and backend services.
 - Learning more about software architecture and database design.
 - Creating digital products focused on usability and real-world needs.
 
-## 🌿 My Approach
+##  My Approach
 
 I believe technology should not only work well, but also feel natural to use.
 
